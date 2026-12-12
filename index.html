@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RE! Effects para DaVinci Resolve</title>
+<meta name="description" content="Tres efectos para DaVinci Resolve, en el Inspector: Speed Ramp, Whip y Ramp Blur. Instalación y uso básico.">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="img/logo.png" alt="" width="30" height="30">RE! Effects</a>
+  <nav>
+    <a href="#instalar" class="hide-s"><span data-l="es">Instalar</span><span data-l="en">Install</span></a>
+    <a href="#uso" class="hide-s"><span data-l="es">Uso básico</span><span data-l="en">Basic use</span></a>
+    <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-set="es">ES</button><button type="button" data-set="en">EN</button></div>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <h1 data-l="es">Rampas, whips y motion blur<br><em>sin salir del Inspector</em></h1><h1 data-l="en">Ramps, whips and motion blur<br><em>right in the Inspector</em></h1>
+  <p class="lead" data-l="es">Tres efectos para la página Edit de DaVinci Resolve. Se arrastran al timeline y se ajustan ahí mismo, con presets y curvas, sin abrir Fusion.</p><p class="lead" data-l="en">Three effects for DaVinci Resolve's Edit page. Drag them onto the timeline and adjust them right there, with presets and curves, without opening Fusion.</p>
+  <div class="actions">
+    <a class="cta" href="https://github.com/maxpiens82/re-effects-releases/releases/download/v1.0.1/RE-Effects-1.0.1-Windows.exe"><span data-l="es">Descargar para Windows</span><span data-l="en">Download for Windows</span></a>
+    <a class="ghost" href="#uso"><span data-l="es">Cómo se usan</span><span data-l="en">How to use them</span></a>
+  </div>
+  <p class="meta"><span data-l="es">Versión 1.0.1 · Windows 10 u 11 · DaVinci Resolve 21.2 o más nuevo</span><span data-l="en">Version 1.0.1 · Windows 10 or 11 · DaVinci Resolve 21.2 or newer</span></p>
+  <div class="cards">
+    <a class="card" href="#speed-ramp"><img src="img/speed-ramp.webp" width="512" height="879" alt="Panel de Speed Ramp"><div><h2>Speed Ramp</h2><p data-l="es">Sobre un clip. Una curva de tiempo con 12 presets: rampas, reversa, ida y vuelta.</p><p data-l="en">On a clip. A time curve with 12 presets: ramps, reverse, ping-pong.</p></div></a>
+    <a class="card" href="#whip"><img src="img/whip.webp" width="501" height="1170" alt="Panel de Whip"><div><h2>Whip</h2><p data-l="es">Sobre un corte. Transición con paneo, zoom o giro, en la dirección que elijas.</p><p data-l="en">Over a cut. A transition with pan, zoom or spin, in any direction.</p></div></a>
+    <a class="card" href="#ramp-blur"><img src="img/ramp-blur.webp" width="512" height="654" alt="Panel de Ramp Blur"><div><h2>Ramp Blur</h2><p data-l="es">Motion blur que sigue el movimiento real de la cámara y crece hacia el corte.</p><p data-l="en">Motion blur that follows the camera's real movement and builds up towards the cut.</p></div></a>
+  </div>
+</section>
+
+<section class="section" id="instalar">
+  <h2 data-l="es">Instalar</h2><h2 data-l="en">Install</h2>
+  <p class="sub" data-l="es">No pide contraseña de administrador.</p><p class="sub" data-l="en">It asks for no administrator password.</p>
+  <ol class="steps" data-l="es"><li>Descarga <a href="https://github.com/maxpiens82/re-effects-releases/releases/download/v1.0.1/RE-Effects-1.0.1-Windows.exe">RE-Effects-1.0.1-Windows.exe</a>.</li><li>Ábrelo y pulsa <b>Instalar</b>. Si Windows muestra un aviso azul, elige <b>Más información</b> y después <b>Ejecutar de todas formas</b>: el instalador no está firmado.</li><li>Cierra DaVinci Resolve y vuelve a abrirlo.</li><li>En la página Edit, abre <b>Effects → Toolbox → Effects → RE!</b></li></ol>
+<ol class="steps" data-l="en"><li>Download <a href="https://github.com/maxpiens82/re-effects-releases/releases/download/v1.0.1/RE-Effects-1.0.1-Windows.exe">RE-Effects-1.0.1-Windows.exe</a>.</li><li>Open it and press <b>Install</b>. If Windows shows a blue warning, choose <b>More info</b>, then <b>Run anyway</b>: the installer isn't signed.</li><li>Close DaVinci Resolve and open it again.</li><li>On the Edit page, open <b>Effects → Toolbox → Effects → RE!</b></li></ol>
+  <div class="notes">
+    <div><h3 data-l="es">Actualizar o quitar</h3><h3 data-l="en">Update or remove</h3><p data-l="es">Para actualizar, instala la versión nueva encima. Para quitarlos: Configuración de Windows → Aplicaciones → RE! Effects.</p><p data-l="en">To update, install the new version over the old one. To remove them: Windows Settings → Apps → RE! Effects.</p></div>
+    <div><h3 data-l="es">Versión gratis de Resolve</h3><h3 data-l="en">Free version of Resolve</h3><p data-l="es">Están hechos para funcionar también ahí, pero todavía no los probamos en una instalación real. Si Find Cut no encuentra el corte, márcalo a mano.</p><p data-l="en">They are built to work there too, but we haven't tried them on a real install yet. If Find Cut doesn't find the cut, set it by hand.</p></div>
+    <div><h3 data-l="es">Mac</h3><h3 data-l="en">Mac</h3><p data-l="es">Hay un <a href="https://github.com/maxpiens82/re-effects-releases/releases/download/v1.0.1/RE-Effects-1.0.1-Mac.zip">paquete para Mac</a> con instrucciones adentro. Todavía no lo probamos en una Mac.</p><p data-l="en">There is a <a href="https://github.com/maxpiens82/re-effects-releases/releases/download/v1.0.1/RE-Effects-1.0.1-Mac.zip">Mac package</a> with instructions inside. We haven&#39;t tried it on a Mac yet.</p></div>
+  </div>
+</section>
+
+<section class="section" id="uso">
+  <h2 data-l="es">Uso básico</h2><h2 data-l="en">Basic use</h2>
+  <div class="where">
+    <p data-l="es">Arrastra el efecto al timeline, selecciona ese clip y abre <b>Inspector → Effects → Fusion</b>. Los controles están todos ahí. Speed Ramp va directo sobre el clip. Whip y Ramp Blur van sobre un <b>Adjustment Clip</b> puesto arriba del corte.</p><p data-l="en">Drag the effect onto the timeline, select that clip and open <b>Inspector → Effects → Fusion</b>. Every control is there. Speed Ramp goes straight on the clip. Whip and Ramp Blur go on an <b>Adjustment Clip</b> placed above the cut.</p>
+    <img src="img/effects.webp" width="696" height="137" alt="La carpeta RE! en el panel Effects" loading=lazy>
+  </div>
+
+  <article class="use" id="speed-ramp"><div><h3>Speed Ramp</h3><p class="on" data-l="es">Va sobre el clip</p><p class="on" data-l="en">Goes on the clip</p>
+<ol data-l="es"><li>Arrástralo sobre el clip y elige un preset, por ejemplo <b>S-Curve</b> o <b>2 Ramps</b>.</li><li>Mueve los puntos y sus manijas. De izquierda a derecha es el tiempo; de abajo hacia arriba, el material. Más empinada es más rápido, plana es congelado, hacia abajo es reversa.</li><li>Para un cambio en un momento exacto, lleva el playhead ahí y pulsa <b>Add Point At Playhead</b>.</li></ol>
+<ol data-l="en"><li>Drag it onto the clip and pick a preset, such as <b>S-Curve</b> or <b>2 Ramps</b>.</li><li>Move the points and their handles. Left to right is time; bottom to top is the footage. Steeper is faster, flat is a freeze, downwards is reverse.</li><li>For a change at an exact moment, put the playhead there and press <b>Add Point At Playhead</b>.</li></ol>
+<dl data-l="es"><dt>Fit Curve To Clip</dt><dd>Vuelve a ajustar la curva al clip si lo alargaste o recortaste.</dd><dt>Frame Blending</dt><dd>Camera da la cámara lenta más limpia. Blend mezcla cuadros; Nearest no mezcla.</dd><dt>Motion Blur</dt><dd>Agrega desenfoque solo donde la rampa va más rápido que lo normal.</dd><dt>Light While Playing</dt><dd>Reproduce en versión liviana. La exportación siempre sale con la calidad completa.</dd></dl>
+<dl data-l="en"><dt>Fit Curve To Clip</dt><dd>Fits the curve to the clip again after you trim or extend it.</dd><dt>Frame Blending</dt><dd>Camera gives the cleanest slow motion. Blend mixes frames; Nearest doesn't.</dd><dt>Motion Blur</dt><dd>Adds blur only where the ramp runs faster than normal.</dd><dt>Light While Playing</dt><dd>Plays a lighter version. Exports always come out in full quality.</dd></dl></div><img src="img/speed-ramp.webp" width="512" height="879" alt="Panel de Speed Ramp" loading=lazy></article>
+
+  <article class="use" id="whip"><div><h3>Whip</h3><p class="on" data-l="es">Va en un Adjustment Clip sobre el corte</p><p class="on" data-l="en">Goes on an Adjustment Clip over the cut</p>
+<ol data-l="es"><li>Pon un Adjustment Clip arriba del corte, de medio segundo a un segundo, y arrastra Whip encima. Busca el corte solo.</li><li>Elige el estilo: <b>Whip</b>, <b>Zoom</b>, <b>Spin</b> o <b>Combo</b>. Debajo, la forma de la curva.</li><li>Gira el dial para cambiar la dirección del paneo y ajusta <b>Distance</b>.</li></ol>
+<ol data-l="en"><li>Put an Adjustment Clip above the cut, half a second to a second long, and drag Whip onto it. It looks for the cut by itself.</li><li>Pick the style: <b>Whip</b>, <b>Zoom</b>, <b>Spin</b> or <b>Combo</b>. Below it, the shape of the curve.</li><li>Turn the dial to change the direction of the pan, and adjust <b>Distance</b>.</li></ol>
+<dl data-l="es"><dt>Find Cut / Set Cut</dt><dd>Find Cut busca el corte de nuevo. Set Cut usa el cuadro donde está el playhead.</dd><dt>Wobble</dt><dd>Un temblor de cámara que se calma después del corte.</dd><dt>Blur, Lens, Grain</dt><dd>Desenfoque, separación de colores y grano. Cada uno se prende o se apaga.</dd></dl>
+<dl data-l="en"><dt>Find Cut / Set Cut</dt><dd>Find Cut looks for the cut again. Set Cut takes the frame under the playhead.</dd><dt>Wobble</dt><dd>A camera shake that settles after the cut.</dd><dt>Blur, Lens, Grain</dt><dd>Blur, colour split and grain. Each one switches on or off.</dd></dl></div><img src="img/whip.webp" width="501" height="1170" alt="Panel de Whip" loading=lazy></article>
+
+  <article class="use" id="ramp-blur"><div><h3>Ramp Blur</h3><p class="on" data-l="es">Va en un Adjustment Clip sobre la parte rápida</p><p class="on" data-l="en">Goes on an Adjustment Clip over the fast part</p>
+<ol data-l="es"><li>Úsalo cuando la rampa ya está hecha de otra forma, por ejemplo con el retime de Resolve. Speed Ramp ya trae su propio motion blur.</li><li>Con <b>Ramp</b>, el desenfoque crece hasta el corte y después baja. Con <b>Constant</b>, es parejo en todo el clip.</li><li>Ajusta la fuerza con <b>Blur Intensity</b> y elige una curva.</li></ol>
+<ol data-l="en"><li>Use it when the ramp was made some other way, such as Resolve's own retime. Speed Ramp already has its own motion blur.</li><li>With <b>Ramp</b>, the blur builds up to the cut and then fades. With <b>Constant</b>, it stays even along the clip.</li><li>Set the strength with <b>Blur Intensity</b> and pick a curve.</li></ol>
+<dl data-l="es"><dt>Set Max Frame</dt><dd>Marca con el playhead el punto de máximo desenfoque.</dd><dt>Direction From</dt><dd>Footage sigue la cámara del material. También puedes fijar la dirección a mano.</dd><dt>Vista previa</dt><dd>Con el clip detenido, la vista puede ser aproximada. Reprodúcelo una vez para verlo bien; la exportación sale correcta.</dd></dl>
+<dl data-l="en"><dt>Set Max Frame</dt><dd>Sets the point of maximum blur at the playhead.</dd><dt>Direction From</dt><dd>Footage follows the camera in the shot. You can also set the direction by hand.</dd><dt>Preview</dt><dd>While paused, the picture can be approximate. Play it once to see it properly; the export comes out right.</dd></dl></div><img src="img/ramp-blur.webp" width="512" height="654" alt="Panel de Ramp Blur" loading=lazy></article>
+</section>
+</main>
+
+<footer class="foot">
+  <span data-l="es">RE! Effects 1.0.1 · <a href="https://github.com/maxpiens82/re-effects-releases/releases">Todas las versiones</a></span><span data-l="en">RE! Effects 1.0.1 · <a href="https://github.com/maxpiens82/re-effects-releases/releases">All releases</a></span>
+</footer>
+
+<script>
+(function () {
+    const pick = (l) => {
+        document.documentElement.lang = l;
+        document.querySelectorAll('.lang button').forEach((b) => b.classList.toggle('on', b.dataset.set === l));
+        try { localStorage.setItem('re.site.lang', l); } catch (e) { /* private mode */ }
+    };
+    let l = new URLSearchParams(location.search).get('lang');
+    try { l = l || localStorage.getItem('re.site.lang'); } catch (e) { /* private mode */ }
+    if (!l) l = (navigator.language || 'es').toLowerCase().startsWith('es') ? 'es' : 'en';
+    pick(l === 'en' ? 'en' : 'es');
+    document.querySelectorAll('.lang button').forEach((b) => b.addEventListener('click', () => pick(b.dataset.set)));
+})();
+</script>
+</body>
+</html>
