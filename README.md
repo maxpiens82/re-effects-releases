@@ -17,7 +17,9 @@ Download the latest version from **[Releases](https://github.com/maxpiens82/re-e
 3. Close DaVinci Resolve and open it again.
 4. On the Edit page: **Effects → Toolbox → Effects → RE!**
 
-To update, install the new version over the old one.
+To update, install the new version over the old one. Effects already in a project keep their panel: drag them in again to get the new controls.
+
+The **Help** checkbox at the end of each panel explains every control (in Spanish).
 
 ## Instalación
 
@@ -26,7 +28,9 @@ To update, install the new version over the old one.
 3. Cierra DaVinci Resolve y vuelve a abrirlo.
 4. En la página Edit: **Effects → Toolbox → Effects → RE!**
 
-Para actualizar, instala la versión nueva encima.
+Para actualizar, instala la versión nueva encima. Los efectos que ya están en un proyecto conservan su panel: arrástralos otra vez para ver los controles nuevos.
+
+La casilla **Help**, al final de cada panel, muestra qué hace cada control.
 
 ---
 
